@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+# tool outputs (frames are large; users regenerate)
+*_motion/
+_anno/
+frames/
+*.mov
+*.mp4
+!examples/*.mp4
